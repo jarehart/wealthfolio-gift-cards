@@ -1,0 +1,34 @@
+{
+  "id": "family-toolkit-gift-cards",
+  "name": "Gift Cards",
+  "version": "0.1.0",
+  "description": "Track gift card balances, spending, reloads, and expiry dates.",
+  "author": "jarehart",
+  "main": "dist/addon.js",
+  "sdkVersion": "3.14.1",
+  "minWealthfolioVersion": "3.14.1",
+  "enabled": true,
+  "contributes": {
+    "routes": [
+      {
+        "id": "gift-cards"
+      }
+    ],
+    "links": {
+      "sidebar": [
+        {
+          "id": "gift-cards",
+          "route": "gift-cards",
+          "label": "Gift Cards",
+          "icon": "gift",
+          "order": 106
+        }
+      ]
+    }
+  },
+  "hostDependencies": {
+    "react": "^19.2.0",
+    "@wealthfolio/ui": "^3.14.1"
+  },
+  "permissions": []
+}
